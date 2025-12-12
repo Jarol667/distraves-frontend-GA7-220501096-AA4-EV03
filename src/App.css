@@ -1,0 +1,24 @@
+.App {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+form {
+  margin: 10px auto;
+  max-width: 600px;
+}
+
+input {
+  margin: 0 2px;
+  padding: 4px;
+}
+
+button {
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
